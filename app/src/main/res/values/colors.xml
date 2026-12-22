@@ -1,0 +1,32 @@
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Main Colors -->
+    <color name="app_background">#F3F6FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="primary_mint">#20A98F</color>
+    <color name="primary_text">#172438</color>
+    <color name="secondary_text">#68788E</color>
+
+    <!-- Input Colors -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#D8E1EA</color>
+
+    <!-- Secondary Surface -->
+    <color name="surface_secondary">#E8EEF4</color>
+
+
+    <color name="highlight_start">#E0F5EF</color>
+    <color name="highlight_end">#C8EAE1</color>
+
+    <color name="dropdown_background">#FFFFFF</color>
+    <color name="dropdown_text">#172438</color>
+    <color name="task_done_text">#8795A5</color>
+    <color name="task_empty_text">#68788E</color>
+    <color name="task_meta_text">#68788E</color>
+    <color name="task_date_text">#20A98F</color>
+    <color name="task_delete">#D94C4C</color>
+    <color name="task_checkbox">#20A98F</color>
+</resources>

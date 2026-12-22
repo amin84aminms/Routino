@@ -1,0 +1,211 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1424"
+    android:fillViewport="true"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="جزئیات فعالیت"
+            android:textColor="#80DCC1"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="right"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اطلاعات فعالیت خود را مشاهده و ویرایش کن."
+            android:textColor="#9BAEC5"
+            android:textSize="14sp"
+            android:gravity="right"
+            android:layout_marginBottom="28dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#16243A"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="عنوان فعالیت"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/etDetailTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="عنوان فعالیت"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#71849C"
+                android:textSize="16sp"
+                android:singleLine="true"
+                android:gravity="right|center_vertical"
+                android:backgroundTint="#80DCC1"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="توضیحات"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/etDetailDescription"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:hint="توضیحات فعالیت..."
+                android:textColor="#FFFFFF"
+                android:textColorHint="#71849C"
+                android:textSize="15sp"
+                android:gravity="top|right"
+                android:inputType="textMultiLine"
+                android:backgroundTint="#80DCC1"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="دسته‌بندی"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spDetailCategory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_spinner"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اولویت"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/spDetailPriority"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_spinner"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تاریخ فعالیت"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvDetailDate"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:gravity="center_vertical|right"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_spinner"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ساعت فعالیت"
+                android:textColor="#80DCC1"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvDetailTime"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:gravity="center_vertical|right"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_spinner"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="22dp" />
+
+            <!-- Reminder setting -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="14dp"
+                android:background="@drawable/bg_spinner"
+                android:layout_marginBottom="26dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="یادآوری این فعالیت"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="۱۰ دقیقه قبل و هنگام شروع فعالیت"
+                        android:textColor="#9BAEC5"
+                        android:textSize="11sp"
+                        android:layout_marginTop="5dp" />
+
+                </LinearLayout>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchDetailReminder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumbTint="#80DCC1"
+                    android:trackTint="#496477" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnUpdateTask"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="ذخیره تغییرات"
+                android:textColor="#0B1424"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#80DCC1" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

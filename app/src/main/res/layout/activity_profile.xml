@@ -1,0 +1,73 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#0B1424"
+    android:layoutDirection="rtl">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="به Routino خوش اومدی!"
+        android:textColor="#FFFFFF"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="برای شروع، دوست داریم بدونیم چی صدات کنیم."
+        android:textColor="#91A2B8"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginBottom="38dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اسم شما"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/etUserName"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:backgroundTint="#80DCC1"
+        android:background="@drawable/profile_input_bg"
+        android:hint="مثلاً محمدامین"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#71839B"
+        android:textSize="16sp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:singleLine="true"
+        android:inputType="textPersonName"
+        android:imeOptions="actionDone"/>
+
+    <Button
+        android:id="@+id/btnSaveProfile"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="28dp"
+        android:text="شروع کنیم"
+        android:textColor="#0B1424"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#80DCC1"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Day, Your Way."
+        android:textColor="#71839B"
+        android:textSize="12sp"
+        android:layout_marginTop="34dp"/>
+
+</LinearLayout>

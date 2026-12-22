@@ -1,0 +1,56 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0B1424"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logoMark"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/routino_logo"
+        android:contentDescription="Routino Logo"
+        android:scaleType="fitCenter"
+        android:alpha="0"
+        android:scaleX="0.7"
+        android:scaleY="0.7"/>
+
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="ROUTINO"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.18"
+        android:alpha="0"/>
+
+    <TextView
+        android:id="@+id/appSlogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="YOUR DAY, YOUR WAY."
+        android:textColor="#80DCC1"
+        android:textSize="13sp"
+        android:letterSpacing="0.12"
+        android:alpha="0"/>
+
+    <TextView
+        android:id="@+id/persianSlogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="هر روز، به سبک خودت."
+        android:textColor="#AAB7C8"
+        android:textSize="14sp"
+        android:alpha="0"/>
+
+</LinearLayout>
